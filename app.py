@@ -206,7 +206,7 @@ st.markdown(
     """
     <hr style="border:1px solid #555;">
     <p style="text-align:center; color:#bbb; font-size:0.9rem;">
-    Developed by BLACKBOX.AI Assistant | Powered by Stable Diffusion XL & ControlNet | Open-Source Models Only
+    Developed by Omkar Gaikwad | Open-Source Models Only
     </p>
     """,
     unsafe_allow_html=True,
